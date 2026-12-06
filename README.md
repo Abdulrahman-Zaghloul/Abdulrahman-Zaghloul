@@ -34,6 +34,12 @@ Six retail source domains taken from an operational Postgres database to a teste
 
 Reads security logs, detects SSH brute force, password spraying and logins after repeated failures, and raises alerts mapped to MITRE ATT&CK with the exact log lines as evidence. Command-line scanner, ingestion API with scoped keys and rate limits, PostgreSQL storage.
 
+### [Cloud Launchpad](https://github.com/Abdulrahman-Zaghloul/Cloud-Launchpad): event-driven file processing on AWS, built in public
+
+`Python` `FastAPI` `Terraform` `AWS S3` `AWS SQS` `LocalStack` `GitHub Actions`
+
+The design: a CSV uploaded to S3 puts a message on SQS, and a Lambda worker validates the file and writes a report. Everything is defined in Terraform and targets LocalStack, so it can be built and tested in CI with no AWS account. Done so far: the FastAPI service skeleton, a private, encrypted uploads bucket and a jobs queue with a dead-letter queue, with ruff, `mypy --strict`, pytest and `terraform plan` in CI. A test keeps the service and the Terraform pointed at the same bucket and queue.
+
 ---
 
 ## More projects
@@ -52,6 +58,7 @@ Reads security logs, detects SSH brute force, password spraying and logins after
 **Languages:** Python · SQL · Java · JavaScript · C  
 **Backend:** FastAPI · SQLAlchemy · Alembic · Pydantic · PostgreSQL · Docker  
 **Data:** PySpark · dbt · Airflow · Parquet · ETL/ELT  
+**Cloud:** AWS S3 and SQS · Terraform · LocalStack  
 **GIS:** PostGIS · GeoPandas · Shapely · OSMnx · NetworkX · ArcGIS Pro · QGIS  
 **Security:** Wazuh · Sysmon · MITRE ATT&CK  
 **Practices:** GitHub Actions CI · mypy · ruff · Linux · Make
@@ -61,4 +68,4 @@ Reads security logs, detects SSH brute force, password spraying and logins after
 ## Contact
 
 **LinkedIn:** [linkedin.com/in/Abdul-Zaghloul](https://www.linkedin.com/in/Abdul-Zaghloul)  
-**Email:** [abdulrahmanxzaghloul@gmail.com](mailto:abdulrahmanxzaghloul@gmail.com)
+**Email:** [abdulrahmansamy2@gmail.com](mailto:abdulrahmansamy2@gmail.com)
